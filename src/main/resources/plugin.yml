@@ -1,0 +1,6 @@
+name: SHKTownPreCore
+version: 1.0.0
+main: kr.shkworld.shktown.SHKTown
+description: SHK Town pre-server core plugin
+author: GyeongRye
+api-version: '1.21'
